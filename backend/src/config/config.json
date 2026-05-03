@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "root",
+    "password": "admin@123",
+    "database": "amba-refreshment",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
